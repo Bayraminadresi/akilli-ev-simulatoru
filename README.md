@@ -1,15 +1,15 @@
-# Akilli Ev Simulatoru
+# Akıllı Ev Simülatörü
 
-C# ile yazilmis konsol uygulamasidir. Hafta1, Hafta2 ve Hafta3 klasorleri her haftanin kodunu icerir.
+C# ile yazılmış konsol uygulamasıdır. Hafta1, Hafta2 ve Hafta3 klasörleri her haftanın kodunu içerir.
 
--> Cihaz ekleme, bulma, listeleme, acma, kapatma ve ayarlama islerini Program sinifindan ayirmak icin. Program artik sadece menuyu yonetir.
+-> Cihaz ekleme, bulma, listeleme, açma, kapatma ve ayarlama işlerini Program sınıfından ayırmak için. Program artık sadece menüyü yönetir.
 
--> IBildirimServisi interface'ine baglidir. Boylece SMS gibi yeni bir bildirim yontemi eklendiginde CihazYoneticisi degismez.
+-> IBildirimServisi interface'ine bağlıdır. Böylece SMS gibi yeni bir bildirim yöntemi eklendiğinde CihazYoneticisi değişmez.
 
--> CihazYoneticisi servisi kendisi olusturmaz, disaridan alir. Hangi servisin kullanilacagina Program karar verir ve servis kolayca degistirilebilir.
+-> CihazYoneticisi servisi kendisi oluşturmaz, dışarıdan alır. Hangi servisin kullanılacağına Program karar verir ve servis kolayca değiştirilebilir.
 
-Kullanilan SOLID prensipleri: Single Responsibility ile her sinif tek bir is yapar. 
-Open/Closed ile yeni bildirim servisi veya cihaz eklemek icin mevcut kod degismez. 
-Liskov Substitution ile her cihaz Cihaz yerine, her servis IBildirimServisi yerine kullanilabilir. 
-Interface Segregation ile ayar ozelligi IAyarlanabilir'e ayrildi, GuvenlikSistemi kullanmadigi metodu uygulamaz. 
-Dependency Inversion ile CihazYoneticisi somut sinifa degil soyutlamaya baglidir.
+Kullanılan SOLID prensipleri: Single Responsibility ile her sınıf tek bir iş yapar. 
+Open/Closed ile yeni bildirim servisi veya cihaz eklemek için mevcut kod değişmez. 
+Liskov Substitution ile her cihaz Cihaz yerine, her servis IBildirimServisi yerine kullanılabilir. 
+Interface Segregation ile ayar özelliği IAyarlanabilir'e ayrıldı, GuvenlikSistemi kullanmadığı metodu uygulamaz. 
+Dependency Inversion ile CihazYoneticisi somut sınıfa değil soyutlamaya bağlıdır.
